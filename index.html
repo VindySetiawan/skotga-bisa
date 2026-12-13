@@ -121,27 +121,31 @@
   status.textContent = 'Memeriksa koneksi database...';
 
   try {
-    const response = await fetch(SUPABASE_URL + '/rest/v1/', {
-      method: 'GET',
-      headers: {
-  apikey: SUPABASE_KEY
-}
-      }
-    });
+  try {
+    const response = await fetch(
+        SUPABASE_URL + '/rest/v1/schools?select=id&limit=1',
+        {
+            method: 'GET',
+            headers: {
+                apikey: SUPABASE_KEY
+            }
+        }
+    );
 
     if (!response.ok) {
-      throw new Error('HTTP ' + response.status);
+        const pesan = await response.text();
+        throw new Error('HTTP ' + response.status + ': ' + pesan);
     }
 
     status.textContent = 'TERHUBUNG KE SUPABASE';
     status.style.background = '#dcfce7';
     status.style.color = '#166534';
 
-  } catch (error) {
+} catch (error) {
     status.textContent = 'KONEKSI GAGAL: ' + error.message;
     status.style.background = '#fee2e2';
     status.style.color = '#991b1b';
-  }
+}
 }
 
   cekKoneksiSupabase();
