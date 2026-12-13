@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c35">
+  <meta name="description" content="Sistem Informasi Akademik SDN Kotakulon 3 Bondowoso">
+  <title>Skotga! Bisa!</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5f9;
+      color: #17243c;
+    }
+    header {
+      background: #101c35;
+      color: white;
+      padding: 28px 22px;
+      border-bottom: 4px solid #d6ad53;
+    }
+    .brand { color: #e5bd69; font-weight: bold; }
+    header h1 { margin: 8px 0; font-size: 28px; }
+    header p { margin: 0; color: #d5dbea; font-size: 14px; }
+    main { padding: 22px; max-width: 850px; margin: auto; }
+    .welcome {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 3px 14px #17243c12;
+    }
+    .welcome h2 { margin-top: 0; }
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .module {
+      background: white;
+      border: 1px solid #e3e7ef;
+      border-radius: 14px;
+      padding: 20px 14px;
+      min-height: 100px;
+    }
+    .module span { font-size: 26px; }
+    .module h3 { font-size: 15px; margin-bottom: 0; }
+    footer {
+      text-align: center;
+      color: #69758a;
+      font-size: 12px;
+      padding: 25px;
+    }
+    @media (min-width: 650px) {
+      .modules { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">SKOTGA! BISA!</div>
+    <h1>Sistem Informasi Akademik</h1>
+    <p>UPTD SPF SDN Kotakulon 3 Bondowoso</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Selamat Datang!</h2>
+      <p>Platform pengelolaan data akademik sekolah secara terpadu.</p>
+      <p><strong>Tahun Ajaran:</strong> 2026/2027</p>
+    </section>
+
+    <section class="modules">
+      <div class="module"><span>👩‍🏫</span><h3>Data Guru</h3></div>
+      <div class="module"><span>👧</span><h3>Data Murid</h3></div>
+      <div class="module"><span>📅</span><h3>Absensi</h3></div>
+      <div class="module"><span>📚</span><h3>Intrakurikuler</h3></div>
+      <div class="module"><span>🌱</span><h3>Kokurikuler</h3></div>
+      <div class="module"><span>🏅</span><h3>Ekstrakurikuler</h3></div>
+      <div class="module"><span>📊</span><h3>Rekap Nilai</h3></div>
+      <div class="module"><span>📄</span><h3>Laporan</h3></div>
+      <div class="module"><span>⚙️</span><h3>Pengaturan</h3></div>
+    </section>
+  </main>
+
+  <footer>
+    Skotga! Bisa! © 2026<br>
+    UPTD SPF SDN Kotakulon 3 Bondowoso
+  </footer>
+</body>
+</html>
