@@ -89,5 +89,37 @@
     Skotga! Bisa! © 2026<br>
     UPTD SPF SDN Kotakulon 3 Bondowoso
   </footer>
+
+<!-- KONEKSI SUPABASE -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+  const SUPABASE_URL =
+    'https://tvmmbzpzlmrkhdpxyebf.supabase.co';
+
+  const SUPABASE_KEY =
+    'sb_publishable_7tDzh6se1wmeNgwfYK_gpg_sdZKXx-G';
+
+  window.supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+  );
+
+  async function cekKoneksiSupabase() {
+    try {
+      const { data, error } =
+        await window.supabaseClient.auth.getSession();
+
+      if (error) throw error;
+
+      console.log('Koneksi Supabase berhasil!');
+    } catch (error) {
+      console.error('Koneksi Supabase gagal:', error.message);
+    }
+  }
+
+  cekKoneksiSupabase();
+</script>
+</body>
 </body>
 </html>
